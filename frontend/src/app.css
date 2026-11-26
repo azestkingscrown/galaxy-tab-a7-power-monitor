@@ -1,0 +1,37 @@
+:root {
+	--bg: #0c0c0c;
+	--surface: #121212;
+	--surface-hover: #181818;
+	--border: #262626;
+	--border-strong: #3a3a3a;
+	--ink: #eceae6;
+	--ink-muted: #8a8784;
+	--ink-dim: #5c5a57;
+	--accent: #e5a93c;
+	--green: #4ade80;
+	--cyan: #38bdf8;
+	--red: #f87171;
+	--radius: 4px;
+	--font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	background-color: var(--bg);
+	color: var(--ink);
+	font-family: var(--font-mono);
+	font-size: 14px;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+
+::selection {
+	background: var(--ink);
+	color: var(--bg);
+}
